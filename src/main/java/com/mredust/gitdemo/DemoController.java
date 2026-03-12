@@ -17,4 +17,8 @@ public class DemoController {
     private void test2() {
         System.out.println("这是开发分支");
     }
+
+    public void test() {
+        System.out.println("这是测试功能");
+    }
 }
