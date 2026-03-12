@@ -22,6 +22,10 @@ public class DemoController {
         System.out.println("这是测试功能");
     }
 
+    public void test3() {
+        System.out.println("开发新功能");
+    }
+
     public void front() {
         System.out.println("主分支开发");
     }
