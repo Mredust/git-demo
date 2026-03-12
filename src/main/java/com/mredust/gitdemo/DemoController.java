@@ -21,4 +21,8 @@ public class DemoController {
     public void test() {
         System.out.println("这是测试功能");
     }
+
+    public void test3() {
+        System.out.println("开发新功能");
+    }
 }
