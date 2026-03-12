@@ -11,4 +11,8 @@ public class FeatController {
     public static void main(String[] args) {
         System.out.println(FEAT);
     }
+
+    public void feat() {
+        System.out.println("完善新功能");
+    }
 }
