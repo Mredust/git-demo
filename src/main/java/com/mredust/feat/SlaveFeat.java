@@ -9,4 +9,8 @@ public class SlaveFeat {
     public void slave() {
         System.out.println("这是从分支的功能");
     }
+
+    public void slave1() {
+        System.out.println("这是从分支开发");
+    }
 }
