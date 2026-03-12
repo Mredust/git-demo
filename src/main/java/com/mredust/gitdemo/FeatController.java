@@ -6,4 +6,9 @@ package com.mredust.gitdemo;
  * @date: 2026-03-12 18:01
  **/
 public class FeatController {
+    public static final String FEAT = "feat";
+
+    public static void main(String[] args) {
+        System.out.println(FEAT);
+    }
 }
