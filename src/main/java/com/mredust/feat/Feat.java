@@ -1,0 +1,12 @@
+package com.mredust.feat;
+
+/**
+ * @description: Feat
+ * @author: Mredust
+ * @date: 2026-03-12 18:33
+ **/
+public class Feat {
+    private String name;
+    private String desc;
+
+}
