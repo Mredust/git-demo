@@ -29,4 +29,8 @@ public class DemoController {
     public void front() {
         System.out.println("主分支开发");
     }
+
+    public void slave() {
+        System.out.println("这是从分支合并");
+    }
 }
