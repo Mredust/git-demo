@@ -9,6 +9,7 @@ public class FeatController {
     public static final String FEAT = "feat";
 
     public static void main(String[] args) {
+        System.out.println("修复遗留的问题");
         System.out.println(FEAT);
     }
 
