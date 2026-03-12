@@ -9,4 +9,12 @@ public class DemoController {
     public static void main(String[] args) {
         System.out.println("第一次修改");
     }
+
+    private void test1() {
+        System.out.println("第二次修改");
+    }
+
+    private void test2() {
+        System.out.println("这是开发分支");
+    }
 }
