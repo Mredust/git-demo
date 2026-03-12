@@ -1,0 +1,12 @@
+package com.mredust.gitdemo;
+
+/**
+ * @description: DemoController
+ * @author: Mredust
+ * @date: 2026-03-12 17:48
+ **/
+public class DemoController {
+    public static void main(String[] args) {
+        System.out.println("第一次修改");
+    }
+}
