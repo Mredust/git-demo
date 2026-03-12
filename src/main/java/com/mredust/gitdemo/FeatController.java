@@ -16,4 +16,8 @@ public class FeatController {
     public void feat() {
         System.out.println("完善新功能");
     }
+
+    public void fix() {
+        System.out.println("修复问题");
+    }
 }
